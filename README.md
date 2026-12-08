@@ -1,16 +1,16 @@
 # Welcome to Jazz Smash!
 
-This is the Github project site for Jazz Smash, created for the Percusion Arts Society as a class project in TC2005B Construccion de Software y Toma de Decisiones. Commits made by the team will be visible, as well as the inclussion of new assets and source code for the game, which are made entirely by us! Our database schemes and website HTML, CSS, and JavaScript files are also included in this repository.
+This is the GitHub project site for our web-based Rhythm Game _Jazz Smash_, created for the Percussive Arts Society as a class project for TC2005B - Construccion de Software y Toma de Decisiones. All MySQL schemas, HTML, CSS, JavaScript, and Unity Assets have been uploaded withing their corresponding directory.
 
-You can also watch a short video detailing how our game works when hosted on al ocal server: https://youtu.be/kyMsS2j6WlQ
+A quick demonstration video of the prototype can be found [here](https://youtu.be/kyMsS2j6WlQ).
 
 # Required software
 
 For all platforms, be sure to have node.js and npm installed in order to host a local server.
 
-Also, make sure to download MySQL workbench, as well as MySQL community server (the latter if you are usinga a mac computer) to set up and run the database dump and its corresponding triggers, views, and stored procedure queries. You can find these downloads here: https://dev.mysql.com/downloads/.
+Also, make sure to download MySQL workbench, as well as MySQL community server (the latter if you are using MacOS) to set up and run the database dump and its corresponding triggers, views, and stored procedure queries. You can find these downloads here: https://dev.mysql.com/downloads/.
 
-We reccommend that you also install Visual Studio Code as an IDE to run some of the commands needed to run this program.
+We recommend that you also install Visual Studio Code as an IDE to run some of the commands needed to run this program.
 
 # Getting started
 
